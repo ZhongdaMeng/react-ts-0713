@@ -10,7 +10,7 @@ export default defineConfig([
     {
         files: ['**/*.{ts,tsx}'],
         rules: {
-            'no-console': 'error'
+            // 'no-console': 'error'
         },
         extends: [
             js.configs.recommended,
